@@ -1,0 +1,6 @@
+isim,puan,cinsiyet
+ali,80,NA
+efe,,efe
+can,70,n.a
+,90,K
+eda,-5,K

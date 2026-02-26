@@ -1,0 +1,8 @@
+#selam
+#isim,puan,cinsiyet
+#öğrencilerin puanları
+ali,80,E
+efe,85,E
+can,70,E
+nur,90,K
+eda,75,K
